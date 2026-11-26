@@ -1,0 +1,65 @@
+site_name: Documentação da SGD
+site_description: Por onde começar na Plataforma de Governo Digital de MS — guias, padrões e estudos da Superintendência de Governo Digital (SETDIG).
+site_author: SETDIG — Secretaria-Executiva de Transformação Digital
+site_url: https://fabioramos-02.github.io/documentacao-sgd/
+
+docs_dir: docs
+
+theme:
+  name: material
+  language: pt-BR
+  logo: assets/img/segov-logo.svg
+  favicon: assets/img/brasao-ms.svg
+  font: false
+  palette:
+    - scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: Modo escuro
+    - scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Modo claro
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.indexes
+    - toc.follow
+    - search.suggest
+    - search.highlight
+
+extra_css:
+  - assets/css/segov.css
+
+extra:
+  generator: false
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+
+nav:
+  - Início: index.md
+  - Plataforma:
+      - Portal, CMS e cartas: plataforma/portal-cms.md
+      - SmartPass (login): plataforma/smartpass.md
+      - Servidor Seguro e integrações: plataforma/integracoes.md
+      - Orquestrador, X-Forms e X-Flows: plataforma/orquestrador.md
+      - IA (X-Agents): plataforma/ia.md
+  - Design System: design-system.md
+  - Padrão e governança: padrao-governanca.md
+  - Estudos: estudos.md
+  - Capacitação: capacitacao.md
+  - Catálogo de sites: catalogo.md
+  - Sobre:
+      - Design deste portal: design.md
