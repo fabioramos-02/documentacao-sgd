@@ -12,7 +12,7 @@ homologado) e quem pode acessar o quê no GitLab, no Orquestrador e no Design Sy
 - [Governança do Orquestrador e do Design System](https://fabioramos-02.github.io/padrao-servicos-plataforma/governanca/):
   grupos no GitLab, como pedir acesso, o que não pode e quem procurar.
 - [Liberação de módulo](https://fabioramos-02.github.io/padrao-servicos-plataforma/liberacao-modulos/): os módulos
-  da plataforma, como funciona a liberação e a jornada do servidor do órgão.
+  da plataforma, como funciona a liberação e a jornada da equipe do órgão, com a gestão de acesso pela Equipe de cadastro.
 - [Governança em slides](https://fabioramos-02.github.io/padrao-servicos-plataforma/apresentacao/governanca/).
 
 ## Os caminhos de um serviço
