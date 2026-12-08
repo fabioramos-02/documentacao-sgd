@@ -11,6 +11,8 @@ homologado) e quem pode acessar o quê no GitLab, no Orquestrador e no Design Sy
   o checklist, o padrão de formulário e a homologação com a SETDIG.
 - [Governança do Orquestrador e do Design System](https://fabioramos-02.github.io/padrao-servicos-plataforma/governanca/):
   grupos no GitLab, como pedir acesso, o que não pode e quem procurar.
+- [Liberação de módulo](https://fabioramos-02.github.io/padrao-servicos-plataforma/liberacao-modulos/): as três
+  camadas (órgão, SmartPass e papel no módulo), a situação de cada módulo e o que falta.
 - [Governança em slides](https://fabioramos-02.github.io/padrao-servicos-plataforma/apresentacao/governanca/).
 
 ## Os caminhos de um serviço
